@@ -1,0 +1,18 @@
+Reflow: terms of use
+Copyright (c) 2026 Reflowdev. All rights reserved.
+
+1. You may download, install and use Reflow free of charge.
+2. You may share links to the official releases page. Please do not re-upload
+   the installer or distribute modified copies.
+3. Reflow is provided "as is", without warranty of any kind. To the extent
+   permitted by law, the author is not liable for damage arising from its use.
+4. Third-party components remain under their own licenses.
+
+Условия использования (по-русски)
+
+1. Reflow можно бесплатно скачивать, устанавливать и использовать.
+2. Можно делиться ссылкой на официальную страницу релизов. Пожалуйста, не
+   перезаливайте установщик и не распространяйте изменённые копии.
+3. Reflow предоставляется «как есть», без каких-либо гарантий. В пределах,
+   допустимых законом, автор не отвечает за ущерб от его использования.
+4. Сторонние компоненты остаются под своими лицензиями.
