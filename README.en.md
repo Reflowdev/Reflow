@@ -1,29 +1,33 @@
 # Reflow
 
-An island for Windows 10 and 11: music, lyrics, notifications and quick commands in one capsule at the top of your screen.
+A free Dynamic Island-style app for Windows 10 and 11: music, lyrics, a pocket for files, a timer and quick commands in one capsule at the top of your screen. No ads, no account.
 
-[**Download the latest version**](https://github.com/Reflowdev/Reflow/releases/latest) · [Русский](README.md) · [Privacy](PRIVACY.md) · [Telegram](https://t.me/ReflowDev)
+[**Download the latest version**](https://github.com/Reflowdev/Reflow/releases/latest) · [Website](https://reflowdev.github.io/Reflow/en/) · [Русский](README.md) · [Privacy](PRIVACY.md) · [Telegram](https://t.me/ReflowDev)
 
-![Player, notifications, commands and translator in the island](images/features-en.jpg)
+![The island in motion: music, pocket, commands and controls](images/island-en.webp)
 
 ## Features
 
 - **Music.** Shows what is playing in Spotify, your browser and other players: cover, seeking, an equalizer in the cover's colors.
 - **Lyrics** that follow the voice, with optional translation.
-- **Full-screen player**, and a clock with the cover when the PC is idle.
-- **Notifications, volume and battery** right in the island.
-- **Clipboard history**, a pocket for files, notepad, timer, translator and color picker.
+- **Full-screen player** with large lyrics and a background in the cover's colors.
+- **Pocket.** Drop a file into the island and take it out where you need it. Clipboard history and notes live there too.
+- **Controls.** Volume, brightness, Wi-Fi, Bluetooth and device charge.
+- **Timer, calculator, converter and color picker** in one click.
+- **Stays out of the way.** In full-screen games and videos it shrinks to a thin strip or hides.
 - **Card collection** made from covers, and listening stats.
 
-Most extras are off after installation: you turn on only what you need.
+![Commands, controls, files and timer in the island](images/features-en.jpg)
 
 | Player | Collection |
 | --- | --- |
 | ![Full-screen player](images/player-en.png) | ![Card collection](images/cards-en.png) |
-| **Stats** | **Settings** |
-| ![Listening stats](images/stats-en.png) | ![Settings window](images/settings-en.png) |
 
-The tracks, names and messages in the pictures are made up.
+**Stats**
+
+<img src="images/stats-en.png" alt="Listening stats" width="560">
+
+The tracks, artists and files in the pictures are made up.
 
 ## Installation
 
